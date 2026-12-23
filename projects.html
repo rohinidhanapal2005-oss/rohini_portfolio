@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects — Rohini Dhanapal | UI/UX Case Studies &amp; Web Builds</title>
+    <meta
+      name="description"
+      content="Selected UI/UX case studies, responsive frontend web builds, website concepts, and graphic design works by Rohini Dhanapal."
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+  </head>
+  <body class="page-projects">
+    <noscript>
+      <style>
+        .preloader { display: none !important; }
+      </style>
+    </noscript>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+    <div class="cursor-follower" id="cursorFollower" aria-hidden="true">
+      <span class="cursor-label" id="cursorLabel"></span>
+    </div>
+
+    <!-- Navigation -->
+    <header class="site-header" id="siteHeader">
+      <div class="header-inner">
+        <a href="index.html" class="brand-mark" aria-label="Rohini Dhanapal Home">
+          Rohini
+        </a>
+
+        <nav class="nav-pill" aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li>
+              <a href="index.html" class="nav-link" data-nav="home">
+                <span>Home</span>
+              </a>
+            </li>
+            <li>
+              <a href="projects.html" class="nav-link is-active" data-nav="projects">
+                <span>Projects</span>
+              </a>
+            </li>
+            <li>
+              <a href="about.html" class="nav-link" data-nav="about">
+                <span>About Me</span>
+              </a>
+            </li>
+          </ul>
+          <a href="index.html#contact" class="nav-cta magnetic-btn" data-magnetic="0.28">
+            <span class="btn-label">Let's Connect</span>
+            <span class="btn-arrow" aria-hidden="true">
+              <i data-lucide="arrow-up-right"></i>
+            </span>
+          </a>
+        </nav>
+
+        <button
+          class="mobile-menu-toggle"
+          id="mobileMenuToggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="mobile-drawer-inner">
+        <nav class="mobile-nav" aria-label="Mobile Navigation">
+          <a href="index.html" class="mobile-nav-link">Home</a>
+          <a href="projects.html" class="mobile-nav-link is-active">Projects</a>
+          <a href="about.html" class="mobile-nav-link">About Me</a>
+          <a href="index.html#contact" class="mobile-nav-link">Let's Connect</a>
+        </nav>
+        <div class="mobile-drawer-footer">
+          <a href="assets/resume/rohini-resume.pdf" download="Rohini_Dhanapal_Resume.pdf" class="btn-pill btn-pill-dark">
+            <span>Download Resume</span>
+            <i data-lucide="download"></i>
+          </a>
+          <div class="mobile-drawer-meta">
+            <a href="mailto:rohinidhanapal2005@gmail.com">rohinidhanapal2005@gmail.com</a>
+            <span>Tiruppur, India</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <main id="mainContent">
+      <!-- ═══════════════════════════════════════════════
+           1. PROJECTS HERO (#F2E7DA)
+      ═══════════════════════════════════════════════ -->
+      <section class="subpage-hero" aria-label="Projects Overview">
+        <div class="section-container">
+          <div class="subpage-hero-top">
+            <p class="eyebrow-text">Selected Works</p>
+            <h1 class="subpage-oversized-title" data-split-chars>PROJECTS</h1>
+          </div>
+
+          <div class="projects-intro-row">
+            <p class="editorial-lead" data-reveal-lines>
+              A curated collection of end-to-end UI/UX case studies, responsive frontend recreations, website UI concepts, and commercial visual design explorations.
+            </p>
+            <div class="project-filters project-filters-light" role="tablist" aria-label="Filter projects">
+              <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">
+                All Projects
+              </button>
+              <button type="button" class="filter-tab" data-filter="ux" role="tab" aria-selected="false">
+                UI/UX Case Studies
+              </button>
+              <button type="button" class="filter-tab" data-filter="web" role="tab" aria-selected="false">
+                Web Development
+              </button>
+              <button type="button" class="filter-tab" data-filter="visual" role="tab" aria-selected="false">
+                Website &amp; Graphic UI
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════
+           2. DETAILED PROJECT SHOWCASES (#000000)
+      ═══════════════════════════════════════════════ -->
+      <section class="projects-section projects-page-grid" aria-label="Project Case Studies">
+        <div class="sticky-projects-wrap">
+          <!-- 01. Zenvy -->
+          <article class="sticky-project-scene" data-category="ux">
+            <div class="showcase-card showcase-card-zenvy">
+              <div class="showcase-left">
+                <div class="showcase-meta-row">
+                  <span class="showcase-index tabular-nums">01</span>
+                  <span class="showcase-sep" aria-hidden="true">·</span>
+                  <span class="showcase-cat">UI/UX Case Study</span>
+                  <span class="showcase-sep" aria-hidden="true">·</span>
+                  <span class="showcase-date tabular-nums">12/2025 – 02/2026</span>
+                </div>
+                <h2 class="showcase-title">Zenvy – AI Lifestyle &amp; Wellness App</h2>
+                <p class="showcase-desc">
+                  A mobile wellness application designed to help users track daily moods, build sustainable habits, and receive AI-driven wellness insights across 15+ responsive mobile screens.
+                </p>
+                <p class="showcase-tech">
+                  Figma · User Surveys · 2 Personas &amp; Empathy Map · Wireframing · Design System
+                </p>
+                <div class="showcase-actions">
+                  <button
+                    type="button"
+                    class="btn-pill btn-pill-accent magnetic-btn js-open-project"
+                    data-project="zenvy"
+                    data-magnetic="0.22"
+                  >
+                    <span>View Case Study</span>
+                    <i data-lucide="arrow-up-right"></i>
+                  </button>
+                  <a
+                    href="https://www.behance.net/gallery/248032171/Zenvy-AI-Wellness-Lifestyle-App"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-pill btn-pill-ghost-light"
+                  >
+                    <span>Behance Gallery</span>
+                    <i data-lucide="external-link"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="showcase-right showcase-phones">
+                <div class="phone-mockup phone-back">
+                  <img src="assets/images/ai_options.png" alt="Zenvy AI recommendations UI" loading="lazy" referrerpolicy="no-referrer" />
+                </div>
+                <div class="phone-mockup phone-mid">
+                  <img src="assets/images/splash3.png" alt="Zenvy splash screen" loading="lazy" referrerpolicy="no-referrer" />
+                </div>
+                <div class="phone-mockup phone-front">
+                  <img src="assets/images/home_screen.png" alt="Zenvy home dashboard UI" loading="lazy" referrerpolicy="no-referrer" />
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02. AUTO RIDE -->
+          <article class="sticky-project-scene" data-category="visual">
+            <div class="showcase-card showcase-card-autoride">
+              <div class="showcase-left">
+                <div class="showcase-meta-row">
+                  <span class="showcase-index tabular-nums">02</span>
+                  <span class="showcase-sep" aria-hidden="true">·</span>
+                  <span class="showcase-cat">Website UI Design</span>
+                  <span class="showcase-sep" aria-hidden="true">·</span>
+                  <span class="showcase-date">Concept Study</span>
+                </div>
+                <h2 class="showcase-title">AUTO RIDE</h2>
+                <p class="showcase-desc">
+                  Clean, structured automotive website interface created in Adobe Photoshop — focused on clear alignment, bold product framing, typography contrast, and visual hierarchy.
+                </p>
+                <p class="showcase-tech">
+                  Adobe Photoshop · Grid Alignment · Typography · Web UI
+                </p>
+                <div class="showcase-actions">
+                  <button
+                    type="button"
+                    class="btn-pill btn-pill-accent magnetic-btn js-open-project"
+                    data-project="autoride"
+                    data-magnetic="0.22"
+                  >
+                    <span>View Project</span>
+                    <i data-lucide="arrow-up-right"></i>
+                  </button>
+                  <a
+                    href="https://www.behance.net/gallery/234460885/AUTO-RIDE"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-pill btn-pill-ghost-light"
+                  >
+                    <span>Behance Gallery</span>
+                    <i data-lucide="external-link"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="showcase-right">
+                <div class="browser-frame">
+                  <div class="browser-bar">
+                    <span class="browser-dot"></span>
+                    <span class="browser-dot"></span>
+                    <span class="browser-dot"></span>
+                    <span class="browser-url">behance.net/gallery/234460885/AUTO-RIDE</span>
+                  </div>
+                  <div class="browser-screen">
+                    <img src="assets/images/car.jpg" alt="Auto Ride UI design" loading="lazy" referrerpolicy="no-referrer" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03. Ableton -->
+          <article class="sticky-project-scene" data-category="web">
+            <div class="showcase-card showcase-card-ableton">
+              <div class="showcase-left">
+                <div class="showcase-meta-row">
+                  <span class="showcase-index tabular-nums">03</span>
+                  <span class="showcase-sep" aria-hidden="true">·</span>
+                  <span class="showcase-cat">Frontend Build</span>
+                  <span class="showcase-sep" aria-hidden="true">·</span>
+                  <span class="showcase-date">HTML &amp; CSS</span>
+                </div>
+                <h2 class="showcase-title">Ableton Website Recreation</h2>
+                <p class="showcase-desc">
+                  Pixel-faithful frontend recreation of Ableton's editorial landing page built with semantic HTML5 and CSS3 — demonstrating mastery of asymmetrical grids and responsive breakpoints.
+                </p>
+                <p class="showcase-tech">
+                  HTML5 · CSS3 · Responsive Grid · Visual Fidelity
+                </p>
+                <div class="showcase-actions">
+                  <button
+                    type="button"
+                    class="btn-pill btn-pill-accent magnetic-btn js-open-project"
+                    data-project="ableton"
+                    data-magnetic="0.22"
+                  >
+                    <span>View Project</span>
+                    <i data-lucide="arrow-up-right"></i>
+                  </button>
+                  <a
+                    href="https://rohinidhanapal2005-oss.github.io/portfolio/ableton.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-pill btn-pill-ghost-light"
+                  >
+                    <span>Live Demo</span>
+                    <i data-lucide="external-link"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="showcase-right">
+                <div class="browser-frame">
+                  <div class="browser-bar">
+                    <span class="browser-dot"></span>
+                    <span class="browser-dot"></span>
+                    <span class="browser-dot"></span>
+                    <span class="browser-url">rohinidhanapal2005-oss.github.io/portfolio/ableton.html</span>
+                  </div>
+                  <div class="browser-screen">
+                    <img src="assets/images/screenshot_2026-04-13_202915.png" alt="Ableton website frontend build" loading="lazy" referrerpolicy="no-referrer" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04. Monogram -->
+          <article class="sticky-project-scene" data-category="web">
+            <div class="showcase-card showcase-card-monogram">
+              <div class="showcase-left">
+                <div class="showcase-meta-row">
+                  <span class="showcase-index tabular-nums">04</span>
+                  <span class="showcase-sep" aria-hidden="true">·</span>
+                  <span class="showcase-cat">Frontend Build</span>
+                  <span class="showcase-sep" aria-hidden="true">·</span>
+                  <span class="showcase-date">Bootstrap</span>
+                </div>
+                <h2 class="showcase-title">Monogram Website Recreation</h2>
+                <p class="showcase-desc">
+                  Responsive storefront layout built with HTML5, CSS3, and Bootstrap — focusing on clean code structure, product card consistency, and fluid mobile-to-desktop scaling.
+                </p>
+                <p class="showcase-tech">
+                  HTML5 · CSS3 · Bootstrap · Responsive Web Design
+                </p>
+                <div class="showcase-actions">
+                  <button
+                    type="button"
+                    class="btn-pill btn-pill-accent magnetic-btn js-open-project"
+                    data-project="monogram"
+                    data-magnetic="0.22"
+                  >
+                    <span>View Project</span>
+                    <i data-lucide="arrow-up-right"></i>
+                  </button>
+                  <a
+                    href="https://rohinidhanapal2005-oss.github.io/portfolio/monogram.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-pill btn-pill-ghost-light"
+                  >
+                    <span>Live Demo</span>
+                    <i data-lucide="external-link"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="showcase-right">
+                <div class="browser-frame">
+                  <div class="browser-bar">
+                    <span class="browser-dot"></span>
+                    <span class="browser-dot"></span>
+                    <span class="browser-dot"></span>
+                    <span class="browser-url">rohinidhanapal2005-oss.github.io/portfolio/monogram.html</span>
+                  </div>
+                  <div class="browser-screen">
+                    <img src="assets/images/screenshot_2026-04-13_202154.png" alt="Monogram website frontend build" loading="lazy" referrerpolicy="no-referrer" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05. Freelance Graphic & Brand Creatives -->
+          <article class="sticky-project-scene" data-category="visual">
+            <div class="showcase-card showcase-card-branding">
+              <div class="showcase-left">
+                <div class="showcase-meta-row">
+                  <span class="showcase-index tabular-nums">05</span>
+                  <span class="showcase-sep" aria-hidden="true">·</span>
+                  <span class="showcase-cat">Graphic &amp; Brand Design</span>
+                  <span class="showcase-sep" aria-hidden="true">·</span>
+                  <span class="showcase-date tabular-nums">10/2024 – Present</span>
+                </div>
+                <h2 class="showcase-title">Social Posters, Logos &amp; Brand Creatives</h2>
+                <p class="showcase-desc">
+                  Ongoing freelance graphic design work producing promotional posters, packaging visuals, logo marks, and marketing banners for local businesses and personal brands.
+                </p>
+                <p class="showcase-tech">
+                  Adobe Photoshop · Adobe Illustrator · Canva · Typography &amp; Branding
+                </p>
+                <div class="showcase-actions">
+                  <button
+                    type="button"
+                    class="btn-pill btn-pill-accent magnetic-btn js-open-project"
+                    data-project="branding"
+                    data-magnetic="0.22"
+                  >
+                    <span>Explore Visuals</span>
+                    <i data-lucide="arrow-up-right"></i>
+                  </button>
+                  <a
+                    href="https://www.behance.net/rohinid3"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-pill btn-pill-ghost-light"
+                  >
+                    <span>Behance Profile</span>
+                    <i data-lucide="external-link"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="showcase-right showcase-collage">
+                <img src="assets/images/flash_sale.png" alt="Promotional sale banner" loading="lazy" class="collage-img collage-a" referrerpolicy="no-referrer" />
+                <img src="assets/images/orangejuice.jpg" alt="Brand packaging concept" loading="lazy" class="collage-img collage-b" referrerpolicy="no-referrer" />
+                <img src="assets/images/chocolate.jpg" alt="Product visual design" loading="lazy" class="collage-img collage-c" referrerpolicy="no-referrer" />
+                <img src="assets/images/logo.jpg" alt="Logo identity mark" loading="lazy" class="collage-img collage-d" referrerpolicy="no-referrer" />
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════
+           3. GALLERY GRID (#FFFFFF)
+      ═══════════════════════════════════════════════ -->
+      <section class="projects-gallery-section" aria-label="Visual Exploration Gallery">
+        <div class="section-container">
+          <div class="section-intro-row">
+            <p class="eyebrow-text">Visual Explorations</p>
+            <h2 class="section-heading-dark" data-reveal-lines>Posters, Branding &amp; Concepts</h2>
+          </div>
+
+          <div class="gallery-masonry-grid">
+            <figure class="archive-item" data-lightbox-src="assets/images/zaeaposter.jpg" data-lightbox-title="Zaea Editorial Poster" data-lightbox-cat="Poster Design">
+              <img src="assets/images/zaeaposter.jpg" alt="Zaea Editorial Poster" loading="lazy" referrerpolicy="no-referrer" />
+              <figcaption>Zaea Editorial Poster</figcaption>
+            </figure>
+            <figure class="archive-item" data-lightbox-src="assets/images/fashionposter.jpg" data-lightbox-title="Fashion Campaign Poster" data-lightbox-cat="Social Media Creative">
+              <img src="assets/images/fashionposter.jpg" alt="Fashion Campaign Poster" loading="lazy" referrerpolicy="no-referrer" />
+              <figcaption>Fashion Campaign</figcaption>
+            </figure>
+            <figure class="archive-item" data-lightbox-src="assets/images/tea.jpg" data-lightbox-title="Artisan Tea Poster" data-lightbox-cat="Brand Creative">
+              <img src="assets/images/tea.jpg" alt="Artisan Tea Poster" loading="lazy" referrerpolicy="no-referrer" />
+              <figcaption>Artisan Tea</figcaption>
+            </figure>
+            <figure class="archive-item" data-lightbox-src="assets/images/clipmask.jpg" data-lightbox-title="Typography Clip-Mask Study" data-lightbox-cat="Typography">
+              <img src="assets/images/clipmask.jpg" alt="Typography Clip-Mask Study" loading="lazy" referrerpolicy="no-referrer" />
+              <figcaption>Clip-Mask Study</figcaption>
+            </figure>
+            <figure class="archive-item" data-lightbox-src="assets/images/illustrate.jpg" data-lightbox-title="Digital Vector Illustration" data-lightbox-cat="Illustration">
+              <img src="assets/images/illustrate.jpg" alt="Digital Vector Illustration" loading="lazy" referrerpolicy="no-referrer" />
+              <figcaption>Vector Illustration</figcaption>
+            </figure>
+            <figure class="archive-item" data-lightbox-src="assets/images/collection.png" data-lightbox-title="Collection Promo Banner" data-lightbox-cat="E-Commerce Banner">
+              <img src="assets/images/collection.png" alt="Collection Promo Banner" loading="lazy" referrerpolicy="no-referrer" />
+              <figcaption>Collection Banner</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════
+           4. CONTACT CTA (#F2E7DA)
+      ═══════════════════════════════════════════════ -->
+      <section class="contact-section" id="contact" aria-label="Contact Rohini">
+        <div class="contact-inner">
+          <p class="eyebrow-text">Start a Conversation</p>
+          <h2 class="contact-heading" data-reveal-lines>
+            Let's Build Something Meaningful Together.
+          </h2>
+          <div class="contact-primary-actions">
+            <a href="mailto:rohinidhanapal2005@gmail.com" class="btn-pill btn-pill-accent magnetic-btn" data-magnetic="0.25">
+              <span>Let's Connect</span>
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+            <a
+              href="assets/resume/rohini-resume.pdf"
+              download="Rohini_Dhanapal_Resume.pdf"
+              class="btn-pill btn-pill-dark magnetic-btn"
+              data-magnetic="0.22"
+            >
+              <span>Download Resume</span>
+              <i data-lucide="download"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="footer">
+      <div class="footer-container">
+        <div class="footer-top-row">
+          <div class="footer-tagline-col">
+            <p class="footer-tagline">
+              Creative Mindset.<br />
+              User-Centered Design.<br />
+              Frontend Precision.
+            </p>
+          </div>
+
+          <div class="footer-links-group">
+            <div class="footer-col">
+              <h3 class="footer-col-title">Quick Links</h3>
+              <ul class="footer-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="assets/resume/rohini-resume.pdf" download="Rohini_Dhanapal_Resume.pdf">Resume</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-col">
+              <h3 class="footer-col-title">Connect With Me</h3>
+              <ul class="footer-menu">
+                <li><a href="https://www.linkedin.com/in/rohini-d-84a40a293/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                <li><a href="https://www.behance.net/rohinid3" target="_blank" rel="noopener noreferrer">Behance</a></li>
+                <li><a href="https://rohinidhanapal2005-oss.github.io/portfolio/" target="_blank" rel="noopener noreferrer">GitHub Portfolio</a></li>
+                <li><a href="mailto:rohinidhanapal2005@gmail.com">Email</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-col footer-top-btn-col">
+              <button type="button" class="back-to-top-btn magnetic-btn" id="backToTopBtn" data-magnetic="0.25" aria-label="Back to top">
+                <span>Back to Top</span>
+                <i data-lucide="arrow-up"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-oversized-brand" aria-hidden="true">
+          <span>ROHINI</span>
+        </div>
+
+        <div class="footer-bottom-row">
+          <span>Tiruppur, India · Open to Work</span>
+          <span>&copy; 2026 Rohini Dhanapal</span>
+          <span>All Rights Reserved</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Full-Screen Image Lightbox -->
+    <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+      <div class="lightbox-backdrop" data-close-lightbox></div>
+      <div class="lightbox-content">
+        <button type="button" class="modal-close-btn" id="lightboxClose" aria-label="Close preview">
+          <i data-lucide="x"></i>
+        </button>
+        <div class="lightbox-media-wrap">
+          <img src="" alt="" id="lightboxImg" />
+        </div>
+        <div class="lightbox-caption">
+          <span class="lightbox-cat" id="lightboxCat"></span>
+          <h3 class="lightbox-title" id="lightboxTitle"></h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project Case Study Detail Modal -->
+    <div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle" aria-hidden="true">
+      <div class="project-modal-backdrop" data-close-project></div>
+      <div class="project-modal-card">
+        <button type="button" class="modal-close-btn" id="projectModalClose" aria-label="Close project details">
+          <i data-lucide="x"></i>
+        </button>
+        <div class="project-modal-body" id="projectModalBody"></div>
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast-notice" id="toastNotice" role="status" aria-live="polite"></div>
+
+    <!-- CDN Libraries -->
+    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+
+    <!-- Application Scripts -->
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/animations.js" defer></script>
+  </body>
+</html>

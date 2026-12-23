@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me — Rohini Dhanapal | UI/UX Designer &amp; Frontend Developer</title>
+  <meta name="description"
+    content="Learn about Rohini Dhanapal — UI/UX Designer & Frontend Developer, BCA graduate (8.4 CGPA), design philosophy, education, experience, and certifications." />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+    rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+</head>
+
+<body class="page-about">
+  <noscript>
+    <style>
+      .preloader {
+        display: none !important;
+      }
+    </style>
+  </noscript>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-follower" id="cursorFollower" aria-hidden="true">
+    <span class="cursor-label" id="cursorLabel"></span>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="brand-mark" aria-label="Rohini Dhanapal Home">
+        Rohini
+      </a>
+
+      <nav class="nav-pill" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li>
+            <a href="index.html" class="nav-link" data-nav="home">
+              <span>Home</span>
+            </a>
+          </li>
+          <li>
+            <a href="projects.html" class="nav-link" data-nav="projects">
+              <span>Projects</span>
+            </a>
+          </li>
+          <li>
+            <a href="about.html" class="nav-link is-active" data-nav="about">
+              <span>About Me</span>
+            </a>
+          </li>
+        </ul>
+        <a href="index.html#contact" class="nav-cta magnetic-btn" data-magnetic="0.28">
+          <span class="btn-label">Let's Connect</span>
+          <span class="btn-arrow" aria-hidden="true">
+            <i data-lucide="arrow-up-right"></i>
+          </span>
+        </a>
+      </nav>
+
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button" aria-label="Toggle navigation menu"
+        aria-expanded="false" aria-controls="mobileDrawer">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="projects.html" class="mobile-nav-link">Projects</a>
+        <a href="about.html" class="mobile-nav-link is-active">About Me</a>
+        <a href="index.html#contact" class="mobile-nav-link">Let's Connect</a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <a href="assets/images/D_ROHINI_FlowCV_Resume_2026-11-20 (1).pdf" download="Rohini_Dhanapal_Resume.pdf" class="btn-pill btn-pill-dark">
+          <span>Download Resume</span>
+          <i data-lucide="download"></i>
+        </a>
+        <div class="mobile-drawer-meta">
+          <a href="mailto:rohinidhanapal2005@gmail.com">rohinidhanapal2005@gmail.com</a>
+          <span>Tiruppur, India</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="mainContent">
+    <!-- ═══════════════════════════════════════════════
+           1. ABOUT HERO (#F2E7DA)
+      ═══════════════════════════════════════════════ -->
+    <section class="subpage-hero" aria-label="About Me Introduction">
+      <div class="section-container">
+        <div class="subpage-hero-top">
+          <p class="eyebrow-text">About Me</p>
+          <h1 class="subpage-oversized-title" data-split-chars>ROHINI</h1>
+        </div>
+
+        <div class="about-hero-split">
+          <div class="about-hero-copy">
+            <p class="hero-kicker">Hello, I'm Rohini Dhanapal</p>
+            <h2 class="about-hero-headline" data-reveal-lines>
+              I design experiences that simplify life &amp; feel deeply human.
+            </h2>
+            <p class="editorial-para" data-reveal-lines>
+              I am a fresher UI/UX Designer &amp; Frontend Developer with hands-on experience designing 15+ mobile
+              screens for an AI wellness application — taking ideas from user surveys, personas, and empathy maps
+              through high-fidelity Figma prototypes and responsive HTML, CSS, and JavaScript builds.
+            </p>
+            <p class="editorial-para" data-reveal-lines>
+              With a strong eye for typography, branding, and modern visual hierarchy (and always a curated playlist
+              running in the background), I focus on creating interfaces that feel effortless and enable seamless
+              designer-developer collaboration.
+            </p>
+            <div class="hero-actions">
+              <a href="assets/images/D_ROHINI_FlowCV_Resume_2026-11-20 (1).pdf" download="Rohini_Dhanapal_Resume.pdf"
+                class="btn-pill btn-pill-accent magnetic-btn" data-magnetic="0.24">
+                <span>Download Resume</span>
+                <i data-lucide="download"></i>
+              </a>
+              <a href="projects.html" class="btn-pill btn-pill-outline magnetic-btn" data-magnetic="0.22">
+                <span>Explore Projects</span>
+                <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="about-hero-media">
+            <div class="about-hero-photo-wrap" data-clip-reveal>
+              <img src="assets/images/rose.jfif" alt="Rohini Dhanapal smiling outdoors" loading="eager"
+                referrerpolicy="no-referrer" />
+            </div>
+            <!-- <div class="about-hero-secondary-photo" data-parallax-mouse="12">
+                <img
+                  src="assets/images/profile_3.jpg"
+                  alt="Rohini Dhanapal candid portrait"
+                  loading="eager"
+                  referrerpolicy="no-referrer"
+                />
+              </div> -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+           2. WHAT MATTERS TO ME (#FFFFFF)
+      ═══════════════════════════════════════════════ -->
+    <section class="philosophy-section" aria-label="Design Values">
+      <div class="section-container">
+        <div class="section-intro-row">
+          <p class="eyebrow-text">Core Principles</p>
+          <h2 class="section-heading-dark" data-reveal-lines>What Matters to Me.</h2>
+        </div>
+
+        <div class="philosophy-grid">
+          <article class="philosophy-card">
+            <span class="philosophy-num tabular-nums">01</span>
+            <h3>Clarity Over Clutter.</h3>
+            <p>
+              Good design should feel effortless. I prioritize clean information architecture, generous spacing, and
+              clear hierarchy so users never feel overwhelmed.
+            </p>
+          </article>
+
+          <article class="philosophy-card">
+            <span class="philosophy-num tabular-nums">02</span>
+            <h3>Empathy Before Pixels.</h3>
+            <p>
+              Every screen starts with understanding real user pain points through surveys, persona development, empathy
+              mapping, and purposeful user flows.
+            </p>
+          </article>
+
+          <article class="philosophy-card">
+            <span class="philosophy-num tabular-nums">03</span>
+            <h3>Design &amp; Code Harmony.</h3>
+            <p>
+              Knowing HTML5, CSS3, Bootstrap, JavaScript, and React JS helps me build Figma design systems that
+              translate cleanly into responsive production code.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+           3. MY APPROACH (#000000)
+      ═══════════════════════════════════════════════ -->
+    <section class="approach-section" aria-label="Design Process">
+      <div class="section-container">
+        <div class="approach-header">
+          <p class="eyebrow-text eyebrow-accent">Always Exploring. Always Evolving.</p>
+          <h2 class="section-heading-light" data-reveal-lines>My UX &amp; Build Approach</h2>
+        </div>
+
+        <div class="approach-grid">
+          <article class="approach-step">
+            <span class="approach-index tabular-nums">01</span>
+            <h3>Discover &amp; Research</h3>
+            <p>
+              Conducting user surveys, framing clear problem statements, building personas, and mapping empathy to
+              anchor every decision in user behavior.
+            </p>
+          </article>
+
+          <article class="approach-step">
+            <span class="approach-index tabular-nums">02</span>
+            <h3>Architect &amp; Wireframe</h3>
+            <p>
+              Structuring information architecture, user flows, and low-fidelity wireframes to validate navigation and
+              task completion early.
+            </p>
+          </article>
+
+          <article class="approach-step">
+            <span class="approach-index tabular-nums">03</span>
+            <h3>Design &amp; Prototype</h3>
+            <p>
+              Crafting scalable Figma component systems, typography scales, and interactive high-fidelity prototypes
+              ready for usability feedback.
+            </p>
+          </article>
+
+          <article class="approach-step">
+            <span class="approach-index tabular-nums">04</span>
+            <h3>Develop &amp; Refine</h3>
+            <p>
+              Bringing interfaces to life with responsive HTML, CSS, Bootstrap, and JavaScript — keeping visual intent
+              intact across every screen size.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+           4. EDUCATION, EXPERIENCE & CERTIFICATIONS (#F2E7DA)
+      ═══════════════════════════════════════════════ -->
+    <section class="about-timeline-section" id="about" aria-label="About Rohini and Resume Timeline">
+      <div class="section-container">
+
+        <!-- <div class="about-split">
+            <div class="about-photo-col">
+              <div class="about-photo-mask" data-clip-reveal>
+                <img
+                  src="assets/images/WhatsApp Image 2026-12-18 at 2.11.45 PM.jpeg"
+                  alt="Rohini Dhanapal smiling outdoors"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+            </div>
+
+            <div class="about-text-col">
+              <p class="eyebrow-text">About Me</p>
+              <h2 class="section-oversized-ink" data-reveal-lines>
+                Designing With Empathy, Building With Precision.
+              </h2>
+              <p class="editorial-para" data-reveal-lines>
+                I'm Rohini Dhanapal, a UI/UX Designer and Frontend Developer based in Tiruppur, India, holding a Bachelor of Computer Applications (8.4/10 CGPA) from Tiruppur Kumaran College for Women.
+              </p>
+              <p class="editorial-para" data-reveal-lines>
+                My strength lies in bridging user research and visual craft with clean frontend code — designing 15+ screens from early surveys and empathy maps through interactive Figma prototypes, and writing responsive HTML, CSS, and JavaScript.
+              </p>
+              <p class="editorial-para" data-reveal-lines>
+                Currently open to Fresher UI/UX Designer opportunities where user-centered design thinking meets thoughtful product engineering.
+              </p>
+              <div class="about-actions">
+                <a
+                  href="assets/resume/rohini-resume.pdf"
+                  download="Rohini_Dhanapal_Resume.pdf"
+                  class="btn-pill btn-pill-dark magnetic-btn"
+                  data-magnetic="0.22"
+                >
+                  <span>Download CV</span>
+                  <i data-lucide="download"></i>
+                </a>
+                <a href="about.html" class="btn-pill btn-pill-outline magnetic-btn" data-magnetic="0.22">
+                  <span>Read Full Story</span>
+                  <i data-lucide="arrow-up-right"></i>
+                </a>
+              </div>
+            </div>
+          </div> -->
+
+        <!-- Editorial Timeline: Experience, Education & Certifications -->
+        <div class="timeline-wrapper" id="timeline">
+          <div class="timeline-header">
+            <p class="eyebrow-text">Background &amp; Credentials</p>
+            <h2 class="timeline-heading" data-reveal-lines>Experience, Education &amp; Certifications</h2>
+          </div>
+
+          <div class="timeline-grid">
+            <!-- Column 1: Experience & Education -->
+            <div class="timeline-col">
+              <h3 class="timeline-group-title">Experience</h3>
+
+              <div class="timeline-list">
+
+                <div class="timeline-line" aria-hidden="true">
+                  <span class="timeline-line-fill"></span>
+                </div>
+
+                <!-- Classified Web Designs -->
+
+                <div class="timeline-item">
+                  <span class="timeline-date tabular-nums">
+                    07/2026 – Present
+                  </span>
+
+
+                  <h4>Web Development &amp; Graphic Design</h4>
+
+                  <p class="timeline-org">
+                    Classified Web Designs
+                  </p>
+
+                  <ul class="timeline-bullets">
+
+                    <li>
+                      Developed responsive corporate websites for clients across various industries.
+                    </li>
+
+                    <li>
+                      Created website layouts with a focus on visual hierarchy, usability, and responsive design.
+                    </li>
+
+                    <li>
+                      Designed social media creatives, promotional banners, and brand marketing materials.
+                    </li>
+
+                  </ul>
+
+                </div>
+
+
+                <!-- Graphic Design Freelance Experience -->
+
+                <div class="timeline-item">
+
+                  <span class="timeline-date tabular-nums">
+                    10/2024 – Present
+                  </span>
+
+                  <h4>Graphic Design Freelance Experience</h4>
+
+                  <p class="timeline-org">
+                    Independent Freelance · Digital &amp; Brand Creatives
+                  </p>
+
+                  <ul class="timeline-bullets">
+
+                    <li>
+                      Designed social media posters, promotional creatives, and marketing banners for businesses and
+                      personal brands.
+                    </li>
+
+                    <li>
+                      Created visually engaging layouts aligned with brand identity, typography, and color hierarchy.
+                    </li>
+
+                    <li>
+                      Delivered creatives optimized across digital platforms.
+                    </li>
+
+                  </ul>
+
+                </div>
+
+              </div>
+
+              <h3 class="timeline-group-title timeline-group-spaced">Education</h3>
+              <div class="timeline-list">
+                <div class="timeline-line" aria-hidden="true"><span class="timeline-line-fill"></span></div>
+
+                <div class="timeline-item">
+                  <span class="timeline-date tabular-nums">2022 – 2025</span>
+                  <h4>Bachelor of Computer Applications (BCA)</h4>
+                  <p class="timeline-org">Tiruppur Kumaran College for Women · Tiruppur, India</p>
+                  <p class="timeline-desc tabular-nums">CGPA: 8.4 / 10</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Column 2: Certifications -->
+            <div class="timeline-col">
+              <h3 class="timeline-group-title">Certifications</h3>
+              <div class="timeline-list">
+                <div class="timeline-line" aria-hidden="true"><span class="timeline-line-fill"></span></div>
+
+                <div class="timeline-item">
+                  <span class="timeline-date tabular-nums">2026</span>
+                  <h4>UI/UX Master Program</h4>
+                  <p class="timeline-org">FITA Academy</p>
+                  <p class="timeline-desc">
+                    End-to-end UX research, information architecture, wireframing, design systems, and interactive Figma
+                    prototyping.
+                  </p>
+                </div>
+
+                <div class="timeline-item">
+                  <span class="timeline-date tabular-nums">2026</span>
+                  <h4>UI UX Designer Internship Certificate</h4>
+                  <p class="timeline-org">GreekPic Creators Private Limited</p>
+                  <p class="timeline-desc">
+                    Hands-on UI/UX design delivery and collaborative product design execution.
+                  </p>
+                </div>
+
+                <div class="timeline-item">
+                  <span class="timeline-date tabular-nums">2025</span>
+                  <h4>Animation Using Flash</h4>
+                  <p class="timeline-org">Tiruppur Kumaran Infoway</p>
+                  <p class="timeline-desc">
+                    Motion timing, keyframe sequencing, and interactive visual storytelling fundamentals.
+                  </p>
+                </div>
+
+                <div class="timeline-item">
+                  <span class="timeline-date tabular-nums">2024</span>
+                  <h4>Professional Soft Skills Program</h4>
+                  <p class="timeline-org">We5 Solution</p>
+                  <p class="timeline-desc">
+                    Structured communication, teamwork, and client presentation skills.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════
+           5. RESUME PREVIEW & DOWNLOAD (#FFFFFF)
+      ═══════════════════════════════════════════════ -->
+    <section class="resume-showcase-section" id="resume" aria-label="Resume Preview">
+      <div class="section-container">
+        <div class="resume-header-row">
+          <div>
+            <p class="eyebrow-text">Official Document</p>
+            <h2 class="section-heading-dark" data-reveal-lines>Resume Overview</h2>
+          </div>
+          <a href="assets/images/D_ROHINI_FlowCV_Resume_2026-11-20 (1).pdf" download="Rohini_Dhanapal_Resume.pdf"
+            class="btn-pill btn-pill-accent magnetic-btn" data-magnetic="0.24">
+            <span>Download PDF Resume</span>
+            <i data-lucide="download"></i>
+          </a>
+        </div>
+
+        <div class="resume-frame-card">
+          <img src="assets/images/Rohini_CV.jpg"
+            alt="Curriculum Vitae of D Rohini — UI UX Designer and Frontend Developer" class="resume-preview-img"
+            loading="lazy" referrerpolicy="no-referrer" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+           6. CONTACT CTA (#F2E7DA)
+      ═══════════════════════════════════════════════ -->
+    <section class="contact-section" id="contact" aria-label="Contact Rohini">
+      <div class="contact-inner">
+        <p class="eyebrow-text">Let's Collaborate</p>
+        <h2 class="contact-heading" data-reveal-lines>
+          Let's Build Something Meaningful Together.
+        </h2>
+        <div class="contact-primary-actions">
+          <a href="mailto:rohinidhanapal2005@gmail.com" class="btn-pill btn-pill-accent magnetic-btn"
+            data-magnetic="0.25">
+            <span>Let's Connect</span>
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+          <a href="assets/images/D_ROHINI_FlowCV_Resume_2026-11-20 (1).pdf" download="Rohini_Dhanapal_Resume.pdf"
+            class="btn-pill btn-pill-dark magnetic-btn" data-magnetic="0.22">
+            <span>Download Resume</span>
+            <i data-lucide="download"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-top-row">
+        <div class="footer-tagline-col">
+          <p class="footer-tagline">
+            Creative Mindset.<br />
+            User-Centered Design.<br />
+            Frontend Precision.
+          </p>
+        </div>
+
+        <div class="footer-links-group">
+          <div class="footer-col">
+            <h3 class="footer-col-title">Quick Links</h3>
+            <ul class="footer-menu">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="about.html">About Me</a></li>
+              <li><a href="assets/images/D_ROHINI_FlowCV_Resume_2026-11-20 (1).pdf" download="Rohini_Dhanapal_Resume.pdf">Resume</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-col-title">Connect With Me</h3>
+            <ul class="footer-menu">
+              <li><a href="https://www.linkedin.com/in/rohini-d-84a40a293/" target="_blank"
+                  rel="noopener noreferrer">LinkedIn</a></li>
+              <li><a href="https://www.behance.net/rohinid3" target="_blank" rel="noopener noreferrer">Behance</a></li>
+              <li><a href="https://rohinidhanapal2005-oss.github.io/portfolio/" target="_blank"
+                  rel="noopener noreferrer">GitHub Portfolio</a></li>
+              <li><a href="mailto:rohinidhanapal2005@gmail.com">Email</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col footer-top-btn-col">
+            <button type="button" class="back-to-top-btn magnetic-btn" id="backToTopBtn" data-magnetic="0.25"
+              aria-label="Back to top">
+              <span>Back to Top</span>
+              <i data-lucide="arrow-up"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-oversized-brand" aria-hidden="true">
+        <span>ROHINI</span>
+      </div>
+
+      <div class="footer-bottom-row">
+        <span>Tiruppur, India · Open to Work</span>
+        <span>&copy; 2026 Rohini Dhanapal</span>
+        <span>All Rights Reserved</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast-notice" id="toastNotice" role="status" aria-live="polite"></div>
+
+  <!-- CDN Libraries -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+
+  <!-- Application Scripts -->
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/animations.js" defer></script>
+</body>
+
+</html>
