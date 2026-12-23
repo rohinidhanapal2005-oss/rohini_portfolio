@@ -1,1 +1,2095 @@
+/* ==========================================================================
+   Rohini Dhanapal — Responsive Breakpoints (320px to 2560px)
+   ========================================================================== */
+
+/* Large Desktop (>= 1600px) */
+@media (min-width: 1600px) {
+  :root {
+    --container-max: 1480px;
+  }
+}
+
+/* Laptop / Medium Desktop (<= 1240px) */
+@media (max-width: 1240px) {
+  .capabilities-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .cap-1,
+  .cap-3 {
+    transform: rotate(2deg);
+  }
+
+  .cap-2,
+  .cap-4 {
+    transform: rotate(-2deg);
+  }
+
+  .toolkit-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .approach-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-float-1 {
+    width: 105px;
+    height: 142px;
+  }
+
+  .hero-float-2 {
+    width: 124px;
+    height: 102px;
+  }
+
+  .hero-float-3 {
+    width: 162px;
+    height: 114px;
+  }
+
+  .hero-float-4 {
+    width: 120px;
+    height: 136px;
+  }
+}
+
+/* Tablet & Small Laptop (<= 1024px) */
+@media (max-width: 1024px) {
+  .hero-display-wrap {
+    margin-bottom: -1.75rem;
+  }
+
+  .hero-composition {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+
+  .hero-col-left {
+    order: 2;
+    grid-column: 1 / 2;
+  }
+
+  .hero-col-center {
+    order: 1;
+    grid-column: 1 / -1;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-portrait-frame {
+    max-width: 360px;
+  }
+
+  .hero-col-right {
+    order: 3;
+    grid-column: 2 / 3;
+    align-items: flex-end;
+  }
+
+  .archive-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 2rem;
+  }
+
+  .archive-sticky-title {
+    position: relative;
+    top: 0;
+    padding-block: 1.5rem;
+  }
+
+  .archive-col-2,
+  .archive-col-3,
+  .archive-col-4 {
+    margin-top: 0;
+  }
+
+  .showcase-card {
+    grid-template-columns: 1fr;
+  }
+
+  .sticky-project-scene {
+    position: relative;
+    top: 0;
+  }
+
+  .about-split,
+  .about-hero-split {
+    grid-template-columns: 1fr;
+  }
+
+  .about-photo-mask,
+  .about-hero-photo-wrap {
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
+  .timeline-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-links-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .philosophy-grid,
+  .gallery-masonry-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile & Tablet Portrait (<= 820px) */
+@media (max-width: 820px) {
+  .nav-pill {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: flex;
+  }
+
+  .site-header {
+    padding: 0.85rem var(--gutter-x);
+  }
+
+  .hero-section {
+    padding-top: 5.5rem;
+    min-height: auto;
+  }
+
+  .hero-display-wrap {
+    margin-bottom: 0.75rem;
+  }
+
+  .hero-composition {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .hero-col-center {
+    order: 1;
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+  }
+
+  .hero-col-left {
+    order: 2;
+    grid-column: 1 / -1;
+    gap: 1.5rem;
+  }
+
+  .hero-col-right {
+    order: 3;
+    grid-column: 1 / -1;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+
+  .hero-float-stack {
+    display: none;
+  }
+
+  .capabilities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .capability-card,
+  .cap-1,
+  .cap-2,
+  .cap-3,
+  .cap-4 {
+    transform: none;
+  }
+
+  .capability-inner {
+    min-height: 240px;
+  }
+
+  .toolkit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .showcase-phones {
+    min-height: 280px;
+    gap: 0.65rem;
+  }
+
+  .phone-mockup {
+    width: 112px;
+    border-radius: 18px;
+    padding: 5px;
+  }
+
+  .phone-front {
+    width: 128px;
+  }
+
+  .philosophy-grid,
+  .approach-grid,
+  .gallery-masonry-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero-secondary-photo {
+    width: 112px;
+    bottom: -1rem;
+    left: 0.5rem;
+  }
+
+  .footer-bottom-row {
+    margin-top: 0.5rem;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Small Mobile (<= 520px, down to 320px) */
+@media (max-width: 520px) {
+  .hero-oversized-name,
+  .subpage-oversized-title {
+    font-size: clamp(3.4rem, 19vw, 5.2rem);
+    letter-spacing: -0.05em;
+  }
+
+  .hero-actions,
+  .about-actions,
+  .showcase-actions,
+  .contact-primary-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-pill {
+    width: 100%;
+  }
+
+  .archive-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .visual-marquee-track img {
+    width: 185px;
+    height: 135px;
+  }
+
+  .toolkit-grid,
+  .contact-links-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tool-card {
+    min-height: 148px;
+  }
+
+  .showcase-collage {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-oversized-brand span {
+    font-size: clamp(3.5rem, 22vw, 6.2rem);
+  }
+}
+
+/* Touch Devices: Disable custom cursor cleanly */
+@media (hover: none), (pointer: coarse) {
+  .cursor-dot,
+  .cursor-follower {
+    display: none !important;
+  }
+}
+/* ==============================================
+   BRIGHT PREMIUM 3D GLASS CARDS
+   ============================================== */
+
+#capabilities {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 70%,
+            rgba(255, 187, 122, 0.25),
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at 85% 30%,
+            rgba(255, 255, 255, 0.80),
+            transparent 45%
+        ),
+        #F2E7DA;
+
+    padding-bottom: clamp(6rem, 10vw, 9rem);
+}
+
+/* Grid Layout */
+
+#capabilities .capabilities-grid {
+    max-width: 1360px;
+    margin: 0 auto;
+    padding: 25px 0 40px;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+/* Uniform Premium Orange Theme — All 4 Cards */
+
+#capabilities .cap-1,
+#capabilities .cap-2,
+#capabilities .cap-3,
+#capabilities .cap-4 {
+    --card-bg: #ff9c33;
+    --card-accent: #FF8200;
+    --card-shadow: rgba(255, 130, 0, 0.28);
+}
+
+/* Card 1 */
+
+#capabilities .cap-1 {
+    --card-image: url("../images/ui-ux-design.png");
+    --image-position: center 12%;
+    --float-offset: 0px;
+    --float-delay: 0s;
+}
+
+/* Card 2 */
+
+#capabilities .cap-2 {
+    --card-image: url("../images/design-systems.png");
+    --image-position: center;
+    --float-offset: 12px;
+    --float-delay: -1.5s;
+}
+
+/* Card 3 */
+
+#capabilities .cap-3 {
+    --card-image: url("../images/Frontend\ Web\ Development.png");
+    --image-position: center;
+    --float-offset: -15px;
+    --float-delay: -3s;
+}
+
+/* Card 4 */
+
+#capabilities .cap-4 {
+    --card-image: url("../images/Brand\ &\ Graphic\ Design.png");
+    --image-position: center 25%;
+    --float-offset: 8px;
+    --float-delay: -4.5s;
+}
+/* Remove Old Card Styles */
+
+#capabilities .capability-card,
+#capabilities .capability-card:hover {
+    min-width: 0;
+    position: relative;
+    background: transparent;
+    border: none;
+    border-radius: 28px;
+    padding: 0;
+    box-shadow: none;
+    transform: none;
+    perspective: 1200px;
+}
+
+/* Premium Glass Card */
+
+#capabilities .capability-inner,
+#capabilities .capability-card:hover .capability-inner {
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    height: 100%;
+    min-height: 365px;
+
+    padding: 12px;
+    border-radius: 28px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 150px;
+
+    background: linear-gradient(
+        145deg,
+        #FFFFFF,
+        var(--card-bg)
+    );
+
+    border: 1.5px solid rgba(255, 255, 255, 0.9);
+
+    box-shadow:
+        0 28px 40px -12px var(--card-shadow),
+        0 8px 15px rgba(69, 40, 0, 0.06),
+        inset 0 1px 3px #FFFFFF;
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    transform:
+        perspective(1200px)
+        rotateX(var(--rotate-x, 0deg))
+        rotateY(var(--rotate-y, 0deg))
+        scale(var(--card-scale, 1));
+
+    animation: brightCardFloat 6s ease-in-out infinite;
+    animation-delay: var(--float-delay);
+
+    transition:
+        transform 0.3s ease-out,
+        box-shadow 0.4s ease;
+}
+
+/* Large Image Area */
+
+#capabilities .capability-inner::before {
+    content: "";
+    position: absolute;
+    z-index: -2;
+
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    height: 75%;
+
+    border-radius: 21px;
+
+    background-image: var(--card-image);
+    background-size: cover;
+    background-position: var(--image-position);
+    background-repeat: no-repeat;
+
+    transition: transform 0.7s ease;
+}
+
+/* Bright Image Fade & Glass Shine */
+
+#capabilities .capability-inner::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+
+    pointer-events: none;
+
+    background:
+        radial-gradient(
+            circle at var(--shine-x, 15%)
+            var(--shine-y, 10%),
+            rgba(255, 255, 255, 0.50),
+            transparent 40%
+        ),
+        linear-gradient(
+            180deg,
+            rgba(255, 255, 255, 0.06) 0%,
+            rgba(255, 255, 255, 0) 35%,
+            transparent 45%,
+            var(--card-bg) 88%
+        );
+}
+
+/* Floating Animation */
+
+@keyframes brightCardFloat {
+    0%, 100% {
+        translate: 0 var(--float-offset);
+    }
+
+    50% {
+        translate: 0 calc(var(--float-offset) - 10px);
+    }
+}
+
+/* Top Icons */
+
+#capabilities .capability-top {
+    position: relative;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 8px;
+    gap: 10px;
+}
+
+/* Floating Frosted Icon */
+
+#capabilities .capability-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--card-accent);
+    background: rgba(255, 255, 255, 0.85);
+
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    box-shadow: 0 5px 18px rgba(69, 40, 0, 0.10);
+}
+
+#capabilities .capability-icon svg {
+    width: 23px;
+    height: 23px;
+}
+
+/* Arrow Icon */
+
+#capabilities .capability-arrow {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--card-accent);
+    background: rgba(255, 255, 255, 0.85);
+
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 50%;
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    transition: all 0.35s ease;
+}
+
+/* Minimal Frosted Glass Content */
+
+#capabilities .capability-body {
+    position: relative;
+
+    min-height: 122px;
+    padding: 18px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    background: rgba(255, 255, 255, 0.82);
+
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 19px;
+
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+
+    box-shadow:
+        0 5px 20px rgba(69, 40, 0, 0.04),
+        inset 0 1px 2px rgba(255, 255, 255, 0.8);
+}
+
+/* Card Heading */
+
+#capabilities .capability-body h3 {
+    font-family: var(--font-display);
+
+    font-size: clamp(1.1rem, 1.4vw, 1.35rem);
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: -0.035em;
+
+    color: #38271D;
+
+    margin: 0 0 7px;
+}
+
+/* Short Description */
+
+#capabilities .capability-body p {
+    font-family: var(--font-body);
+    font-size: 0.88rem;
+    font-weight: 500;
+    line-height: 1.5;
+    color: #66584F;
+
+    margin: 0;
+}
+
+/* ==============================================
+   3D HOVER INTERACTION
+   ============================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+    #capabilities .capability-card:hover {
+        z-index: 5;
+    }
+
+    #capabilities .capability-card:hover .capability-inner {
+        --card-scale: 1.045;
+
+        box-shadow:
+            0 45px 55px -12px var(--card-shadow),
+            0 10px 25px rgba(69, 40, 0, 0.10);
+    }
+
+    #capabilities .capability-card:hover .capability-inner::before {
+        transform: scale(1.08);
+    }
+
+    #capabilities .capability-card:hover .capability-arrow {
+        background: var(--card-accent);
+        border-color: var(--card-accent);
+        color: #FFFFFF;
+        transform: rotate(12deg);
+    }
+}
+
+/* ==============================================
+   RESPONSIVE DESIGN
+   ============================================== */
+
+/* Laptop & Tablet */
+
+@media (max-width: 1240px) {
+
+    #capabilities .capabilities-grid {
+        max-width: 820px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px;
+    }
+
+    #capabilities .capability-inner,
+    #capabilities .capability-card:hover .capability-inner {
+        min-height: 365px;
+    }
+
+    #capabilities .capability-body h3 {
+        font-size: 1.3rem;
+    }
+}
+
+/* Tablet Portrait */
+
+@media (max-width: 820px) {
+
+    #capabilities .capabilities-grid {
+        gap: 20px;
+        padding: 10px 0;
+    }
+
+    #capabilities .capability-inner,
+    #capabilities .capability-card:hover .capability-inner {
+        animation: none;
+        translate: none;
+        min-height: 340px;
+        gap: 125px;
+    }
+
+    #capabilities .capability-body {
+        padding: 15px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    #capabilities .capabilities-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        gap: 24px;
+    }
+
+    #capabilities .capability-inner,
+    #capabilities .capability-card:hover .capability-inner {
+        min-height: 345px;
+        transform: none;
+        border-radius: 25px;
+    }
+
+    #capabilities .capability-body {
+        min-height: 110px;
+        padding: 18px;
+    }
+
+    #capabilities .capability-body h3 {
+        font-size: 1.3rem;
+    }
+
+    #capabilities .capability-body p {
+        font-size: 0.88rem;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #capabilities .capability-inner,
+    #capabilities .capability-card:hover .capability-inner {
+        animation: none;
+        translate: none;
+        transform: none;
+        transition: none;
+    }
+
+    #capabilities .capability-inner::before {
+        transform: none;
+        transition: none;
+    }
+}
+/* ==================================================
+   VISUAL ARCHIVE — FLOATING SCROLL REVEAL GALLERY
+   ================================================== */
+
+#archive {
+    position: relative;
+    isolation: isolate;
+    background: #FFFFFF;
+
+    padding-top: 100px;
+    padding-bottom: 80px;
+
+    overflow: clip;
+}
+
+/* Main Archive Stage */
+
+#archive .archive-sticky-stage {
+    position: relative;
+    max-width: 1480px;
+    width: 100%;
+    margin: 0 auto;
+
+    padding-inline: clamp(20px, 5vw, 80px);
+    padding-bottom: 120px;
+}
+
+/* ================================================
+   STICKY BACKGROUND TEXT
+   ================================================ */
+
+#archive .archive-sticky-title {
+    position: sticky;
+
+    top: 32vh;
+
+    z-index: 1;
+    width: 100%;
+    height: 0;
+
+    padding: 0;
+    margin: 0;
+
+    text-align: center;
+    pointer-events: none;
+    user-select: none;
+}
+
+#archive .archive-sticky-title h2 {
+    font-family: var(--font-display);
+
+    font-size: clamp(75px, 12vw, 190px);
+    font-weight: 600;
+
+    letter-spacing: -0.075em;
+    line-height: 0.88;
+
+    color: #E9E7E5;
+
+    margin: 0;
+    padding: 0;
+}
+
+/* Hide Old Subtitle */
+
+#archive .archive-subtitle {
+    display: none;
+}
+
+/* ================================================
+   FLOATING STAGGERED POSTER LAYOUT
+   ================================================ */
+
+#archive .archive-columns {
+    position: relative;
+    z-index: 2;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: clamp(25px, 5vw, 80px);
+
+    margin-top: 0;
+
+    padding-top: clamp(230px, 40vh, 420px);
+    padding-bottom: 80px;
+
+    align-items: start;
+}
+
+/* Individual Columns */
+
+#archive .archive-col {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: clamp(100px, 13vw, 200px);
+
+    min-width: 0;
+}
+
+/* Different Heights */
+
+#archive .archive-col-1 {
+    margin-top: 0;
+}
+
+#archive .archive-col-2 {
+    margin-top: 220px;
+}
+
+#archive .archive-col-3 {
+    margin-top: 90px;
+}
+
+#archive .archive-col-4 {
+    margin-top: 310px;
+}
+
+/* ================================================
+   POSTER CARDS
+   ================================================ */
+
+#archive .archive-item {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    height: auto;
+
+    margin: 0;
+    padding: 0;
+
+    overflow: hidden;
+
+    background: transparent;
+    border: none;
+    border-radius: 10px;
+
+    box-shadow: none;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.5s ease,
+        box-shadow 0.5s ease;
+}
+
+/* Different Poster Sizes */
+
+#archive .archive-col-1 .archive-item {
+    width: 95%;
+    align-self: flex-start;
+}
+
+#archive .archive-col-2 .archive-item {
+    width: 85%;
+    align-self: flex-end;
+}
+
+#archive .archive-col-3 .archive-item {
+    width: 100%;
+    align-self: center;
+}
+
+#archive .archive-col-4 .archive-item {
+    width: 90%;
+    align-self: flex-end;
+}
+
+/* ================================================
+   BLUR TO CLEAR IMAGE REVEAL
+   ================================================ */
+
+#archive .archive-item img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    aspect-ratio: auto 4 / 5;
+    object-fit: contain;
+
+    border-radius: 10px;
+
+    filter: blur(var(--archive-blur, 0px));
+
+    opacity: var(--archive-opacity, 1);
+
+    transform:
+        translateY(var(--archive-y, 0px))
+        scale(var(--archive-scale, 1));
+
+    clip-path: inset(
+        var(--archive-clip, 0%) 0 0 0 round 10px
+    );
+
+    transition:
+        filter 0.18s linear,
+        opacity 0.18s linear,
+        transform 0.3s ease,
+        clip-path 0.25s ease;
+
+    will-change: filter, opacity, transform;
+}
+
+/* ================================================
+   POSTER HOVER EFFECT
+   ================================================ */
+
+@media (hover: hover) and (pointer: fine) {
+
+    #archive .archive-item:hover {
+        z-index: 5;
+
+        transform: translateY(-8px);
+
+        box-shadow:
+            0 20px 45px rgba(0, 0, 0, 0.12);
+    }
+
+    #archive .archive-item:hover img {
+        filter: blur(0);
+        opacity: 1;
+        clip-path: inset(0 round 10px);
+        transform: scale(1.035);
+    }
+}
+
+/* Existing Caption — Visible Only On Hover */
+
+#archive .archive-item figcaption {
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    padding: 35px 15px 15px;
+
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.70)
+    );
+
+    color: #FFFFFF;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    opacity: 0;
+
+    transition: opacity 0.4s ease;
+}
+
+#archive .archive-item:hover figcaption {
+    opacity: 1;
+}
+
+/* ================================================
+   DECORATIVE FLOATING ORANGE FOLDERS
+   ================================================ */
+
+#archive .archive-folder {
+    position: absolute;
+    z-index: 1;
+
+    width: clamp(55px, 6vw, 95px);
+    height: clamp(45px, 5vw, 75px);
+
+    pointer-events: none;
+
+    background: linear-gradient(
+        135deg,
+        #C45100,
+        #FF8200 50%,
+        #FFCA85
+    );
+
+    border-radius: 14px;
+
+    clip-path: polygon(
+        0 0,
+        35% 0,
+        48% 18%,
+        100% 18%,
+        100% 100%,
+        0 100%
+    );
+
+    box-shadow:
+        inset 0 2px 4px rgba(255, 255, 255, 0.7),
+        inset 0 -8px 15px rgba(130, 40, 0, 0.3);
+
+    animation: archiveFolderFloat 5s ease-in-out infinite;
+}
+
+/* Folder Front Glass Layer */
+
+#archive .archive-folder::after {
+    content: "";
+
+    position: absolute;
+    inset: 25% 0 0;
+
+    border-radius: 12px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(255, 220, 170, 0.9),
+        rgba(255, 130, 0, 0.65),
+        rgba(196, 81, 0, 0.8)
+    );
+
+    border-top: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+/* Folder Positions */
+
+#archive .archive-folder:nth-of-type(1) {
+    top: 20%;
+    left: 24%;
+    --folder-rotation: -18deg;
+}
+
+#archive .archive-folder:nth-of-type(2) {
+    top: 40%;
+    right: 26%;
+    --folder-rotation: 15deg;
+    animation-delay: -1.5s;
+}
+
+#archive .archive-folder:nth-of-type(3) {
+    top: 65%;
+    left: 30%;
+    --folder-rotation: -12deg;
+    animation-delay: -2.5s;
+}
+
+#archive .archive-folder:nth-of-type(4) {
+    top: 85%;
+    right: 12%;
+    --folder-rotation: 20deg;
+    animation-delay: -3.5s;
+}
+
+@keyframes archiveFolderFloat {
+
+    0%, 100% {
+        transform:
+            translateY(0)
+            rotate(var(--folder-rotation, 0deg));
+    }
+
+    50% {
+        transform:
+            translateY(-18px)
+            rotate(
+                calc(var(--folder-rotation, 0deg) + 6deg)
+            );
+    }
+}
+
+/* ================================================
+   TABLET RESPONSIVE
+   ================================================ */
+
+@media (max-width: 1024px) {
+
+    #archive .archive-columns {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        max-width: 760px;
+        margin-inline: auto;
+
+        gap: 65px 55px;
+        padding-top: 230px;
+    }
+
+    #archive .archive-col {
+        gap: 100px;
+    }
+
+    #archive .archive-col-1,
+    #archive .archive-col-3 {
+        margin-top: 0;
+    }
+
+    #archive .archive-col-2,
+    #archive .archive-col-4 {
+        margin-top: 100px;
+    }
+
+    #archive .archive-sticky-title {
+        position: sticky;
+        top: 35vh;
+        height: 0;
+    }
+
+    #archive .archive-sticky-title h2 {
+        font-size: clamp(80px, 15vw, 140px);
+    }
+
+    #archive .archive-folder {
+        width: 55px;
+        height: 45px;
+    }
+}
+
+/* ================================================
+   MOBILE RESPONSIVE
+   ================================================ */
+
+@media (max-width: 600px) {
+
+    #archive {
+        padding-top: 55px;
+        padding-bottom: 40px;
+    }
+
+    #archive .archive-sticky-stage {
+        padding-inline: 18px;
+        padding-bottom: 40px;
+    }
+
+    #archive .archive-sticky-title {
+        position: sticky;
+        top: 40vh;
+    }
+
+    #archive .archive-sticky-title h2 {
+        font-size: clamp(58px, 15vw, 90px);
+        letter-spacing: -0.065em;
+    }
+
+    #archive .archive-columns {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 45px 18px;
+
+        padding-top: 180px;
+        padding-bottom: 40px;
+    }
+
+    #archive .archive-col {
+        gap: 65px;
+    }
+
+    #archive .archive-col-1,
+    #archive .archive-col-3 {
+        margin-top: 0;
+    }
+
+    #archive .archive-col-2,
+    #archive .archive-col-4 {
+        margin-top: 65px;
+    }
+
+    #archive .archive-col .archive-item {
+        width: 100%;
+    }
+
+    #archive .archive-item,
+    #archive .archive-item img {
+        border-radius: 7px;
+    }
+
+    #archive .archive-folder {
+        width: 38px;
+        height: 32px;
+        opacity: 0.7;
+    }
+}
+
+/* Small Mobile Screens */
+
+@media (max-width: 360px) {
+
+    #archive .archive-columns {
+        grid-template-columns: 1fr;
+    }
+
+    #archive .archive-col {
+        margin-top: 0;
+        gap: 45px;
+    }
+
+    #archive .archive-col .archive-item {
+        width: 82%;
+        align-self: flex-start;
+    }
+
+    #archive .archive-col .archive-item:nth-child(even) {
+        align-self: flex-end;
+    }
+
+    #archive .archive-folder {
+        display: none;
+    }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #archive .archive-item img {
+        filter: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+        clip-path: none !important;
+        transition: none;
+    }
+
+    #archive .archive-folder {
+        animation: none;
+    }
+}
+/* ================================================
+   VISUAL ARCHIVE — COMPACT MIXED SIZE LAYOUT
+   ================================================ */
+
+#archive {
+    padding-top: 65px;
+    padding-bottom: 55px;
+}
+
+/* Wider Gallery Area */
+
+#archive .archive-sticky-stage {
+    max-width: 1600px;
+    width: 100%;
+
+    padding-inline: clamp(20px, 3vw, 45px);
+    padding-bottom: 40px;
+}
+
+/* Reduced Horizontal Spacing */
+
+#archive .archive-columns {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: clamp(20px, 3vw, 45px);
+
+    padding-top: clamp(130px, 24vh, 220px);
+    padding-bottom: 25px;
+
+    align-items: start;
+}
+
+/* Reduced Vertical Spacing */
+
+#archive .archive-col {
+    display: flex;
+    flex-direction: column;
+
+    gap: clamp(28px, 4vw, 65px);
+
+    min-width: 0;
+}
+
+/* Staggered Position — Reduced Empty Space */
+
+#archive .archive-col-1 {
+    margin-top: 0;
+}
+
+#archive .archive-col-2 {
+    margin-top: 80px;
+}
+
+#archive .archive-col-3 {
+    margin-top: 30px;
+}
+
+#archive .archive-col-4 {
+    margin-top: 110px;
+}
+
+/* ================================================
+   MIXED POSTER SIZES
+   ================================================ */
+
+#archive .archive-col .archive-item {
+    position: relative;
+
+    max-width: 100%;
+    height: auto;
+
+    margin: 0;
+
+    border-radius: 10px;
+    overflow: hidden;
+
+    align-self: center;
+}
+
+/* Large Poster */
+
+#archive .archive-col .archive-item.archive-large {
+    width: 100%;
+}
+
+/* Medium Poster */
+
+#archive .archive-col .archive-item.archive-medium {
+    width: 88%;
+}
+
+/* Small Poster */
+
+#archive .archive-col .archive-item.archive-small {
+    width: 72%;
+}
+
+/* Alternate Alignment */
+
+#archive .archive-col .archive-item:nth-child(odd) {
+    align-self: flex-start;
+}
+
+#archive .archive-col .archive-item:nth-child(even) {
+    align-self: flex-end;
+}
+
+/* Preserve Original Poster Dimensions */
+
+#archive .archive-item img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    aspect-ratio: auto 4 / 5;
+    object-fit: contain;
+
+    border-radius: inherit;
+}
+
+/* Subtle Poster Shadow */
+
+#archive .archive-item {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+/* Keep Background Heading */
+
+#archive .archive-sticky-title h2 {
+    font-size: clamp(75px, 11vw, 175px);
+    color: #E9E7E5;
+    line-height: 0.88;
+}
+
+/* Smaller Decorative Folders */
+
+#archive .archive-folder {
+    width: clamp(40px, 4vw, 65px);
+    height: clamp(32px, 3vw, 52px);
+}
+
+/* ================================================
+   TABLET — COMPACT MASONRY
+   ================================================ */
+
+@media (max-width: 1024px) {
+
+    #archive .archive-columns {
+        display: block;
+
+        column-count: 2;
+        column-gap: 28px;
+
+        max-width: 850px;
+        margin-inline: auto;
+
+        padding-top: 150px;
+        padding-bottom: 20px;
+    }
+
+    #archive .archive-col {
+        display: contents;
+    }
+
+    #archive .archive-col .archive-item {
+        display: inline-block;
+
+        break-inside: avoid;
+        vertical-align: top;
+
+        margin-bottom: 28px;
+    }
+
+    #archive .archive-col .archive-item.archive-large {
+        width: 100%;
+    }
+
+    #archive .archive-col .archive-item.archive-medium {
+        width: 92%;
+    }
+
+    #archive .archive-col .archive-item.archive-small {
+        width: 80%;
+    }
+
+    #archive .archive-sticky-title h2 {
+        font-size: clamp(75px, 14vw, 140px);
+    }
+}
+
+/* ================================================
+   MOBILE — TWO COLUMN MASONRY
+   ================================================ */
+
+@media (max-width: 600px) {
+
+    #archive {
+        padding-top: 40px;
+        padding-bottom: 30px;
+    }
+
+    #archive .archive-sticky-stage {
+        padding-inline: 14px;
+        padding-bottom: 20px;
+    }
+
+    #archive .archive-columns {
+        display: block;
+
+        column-count: 2;
+        column-gap: 14px;
+
+        padding-top: 120px;
+        padding-bottom: 10px;
+    }
+
+    #archive .archive-col .archive-item {
+        margin-bottom: 18px;
+        border-radius: 6px;
+    }
+
+    #archive .archive-col .archive-item.archive-large {
+        width: 100%;
+    }
+
+    #archive .archive-col .archive-item.archive-medium {
+        width: 94%;
+    }
+
+    #archive .archive-col .archive-item.archive-small {
+        width: 85%;
+    }
+
+    #archive .archive-sticky-title h2 {
+        font-size: clamp(58px, 14vw, 85px);
+    }
+
+    #archive .archive-folder {
+        display: none;
+    }
+}
+
+/* Extra Small Mobile */
+
+@media (max-width: 360px) {
+
+    #archive .archive-columns {
+        column-count: 1;
+        max-width: 300px;
+    }
+
+    #archive .archive-col .archive-item {
+        margin-bottom: 22px;
+    }
+}
+/* ===============================================
+   VISUAL ARCHIVE - AUTOMATIC MASONRY ALIGNMENT
+   =============================================== */
+
+/* Reduce Extra Section Spacing */
+
+#archive {
+    padding-top: 60px;
+    padding-bottom: 30px;
+}
+
+#archive .archive-sticky-stage {
+    max-width: 1600px;
+    padding-bottom: 0;
+}
+
+/* Automatically Balanced Masonry Columns */
+
+#archive .archive-columns {
+    position: relative;
+    display: block;
+
+    column-count: 4;
+    column-gap: 35px;
+    column-fill: balance;
+
+    width: 100%;
+    max-width: 1500px;
+
+    margin: 0 auto;
+    padding-top: 170px;
+    padding-bottom: 0;
+}
+
+/* Remove Fixed Column Heights & Offsets */
+
+#archive .archive-col {
+    display: contents;
+    margin: 0;
+    padding: 0;
+    transform: none !important;
+}
+
+/* Poster Alignment */
+
+#archive .archive-col .archive-item {
+    display: block;
+    position: relative;
+
+    break-inside: avoid;
+    -webkit-column-break-inside: avoid;
+
+    height: auto;
+    min-height: 0;
+
+    margin: 0 auto 35px;
+
+    border-radius: 10px;
+    overflow: hidden;
+
+    vertical-align: top;
+}
+
+/* Mixed Poster Sizes */
+
+#archive .archive-col .archive-item.archive-large {
+    width: 100%;
+}
+
+#archive .archive-col .archive-item.archive-medium {
+    width: 90%;
+}
+
+#archive .archive-col .archive-item.archive-small {
+    width: 78%;
+}
+
+/* Alternate Left & Right Alignment */
+
+#archive .archive-col .archive-item:nth-child(odd) {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+#archive .archive-col .archive-item:nth-child(even) {
+    margin-left: auto;
+    margin-right: 0;
+}
+
+/* Original Image Ratio */
+
+#archive .archive-item img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    object-fit: contain;
+    border-radius: inherit;
+}
+
+/* Remove Extra Bottom Margin From Marquee */
+
+#archive .visual-marquee-wrap {
+    margin-top: 15px;
+    padding-block: 15px;
+}
+
+/* ===============================================
+   LAPTOP RESPONSIVE
+   =============================================== */
+
+@media (max-width: 1200px) {
+
+    #archive .archive-columns {
+        column-count: 3;
+        column-gap: 25px;
+        padding-top: 150px;
+    }
+
+    #archive .archive-col .archive-item {
+        margin-bottom: 25px;
+    }
+}
+
+/* ===============================================
+   TABLET RESPONSIVE
+   =============================================== */
+
+@media (max-width: 900px) {
+
+    #archive .archive-columns {
+        column-count: 2;
+        column-gap: 22px;
+        padding-top: 130px;
+    }
+
+    #archive .archive-col .archive-item {
+        margin-bottom: 22px;
+    }
+}
+
+/* ===============================================
+   MOBILE RESPONSIVE
+   =============================================== */
+
+@media (max-width: 600px) {
+
+    #archive {
+        padding-top: 40px;
+        padding-bottom: 20px;
+    }
+
+    #archive .archive-columns {
+        column-count: 2;
+        column-gap: 14px;
+        padding-top: 100px;
+    }
+
+    #archive .archive-col .archive-item {
+        margin-bottom: 16px;
+        border-radius: 7px;
+    }
+
+    #archive .archive-col .archive-item.archive-large {
+        width: 100%;
+    }
+
+    #archive .archive-col .archive-item.archive-medium {
+        width: 94%;
+    }
+
+    #archive .archive-col .archive-item.archive-small {
+        width: 88%;
+    }
+
+    #archive .archive-folder {
+        display: none;
+    }
+}
+
+/* Extra Small Mobile */
+
+@media (max-width: 360px) {
+
+    #archive .archive-columns {
+        column-count: 1;
+        max-width: 310px;
+    }
+}
+/* ================================================
+   MY CREATIVE TOOLKIT - MINIMAL PREMIUM DESIGN
+   ================================================ */
+
+#toolkit {
+    background: #000000;
+
+    padding-top: clamp(65px, 7vw, 100px);
+    padding-bottom: 30px;
+}
+
+/* Heading Alignment */
+
+#toolkit .toolkit-heading-wrap {
+    display: block;
+    text-align: center;
+
+    margin-bottom: 45px;
+}
+
+/* Tools Grid */
+
+#toolkit .toolkit-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    max-width: 900px;
+    margin: 0 auto;
+
+    gap: 20px;
+}
+
+/* Compact Equal Size Cards */
+
+#toolkit .tool-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 18px;
+
+    min-width: 0;
+    min-height: 155px;
+
+    padding: 22px 15px;
+
+    background: linear-gradient(
+        145deg,
+        #191919,
+        #111111
+    );
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.03),
+        0 8px 25px rgba(0, 0, 0, 0.15);
+
+    transition:
+        background 0.4s ease,
+        border-color 0.4s ease,
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+/* Logo Container */
+
+#toolkit .tool-icon {
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: transparent;
+
+    padding: 0;
+    border-radius: 12px;
+
+    transition: transform 0.4s ease;
+}
+
+/* Original Brand Images */
+
+#toolkit .tool-icon img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    filter: none;
+}
+
+/* WordPress Brand Colour */
+
+#toolkit .wordpress-icon {
+    background: #FFFFFF;
+    padding: 8px;
+}
+
+#toolkit .wordpress-icon img {
+    filter:
+        invert(33%)
+        sepia(70%)
+        saturate(750%)
+        hue-rotate(155deg);
+}
+
+/* Shopify Brand Green */
+
+#toolkit .shopify-icon img {
+    filter:
+        invert(70%)
+        sepia(72%)
+        saturate(500%)
+        hue-rotate(35deg)
+        brightness(97%)
+        contrast(87%);
+}
+
+/* Tool Names */
+
+#toolkit .tool-meta h3 {
+    font-family: var(--font-display);
+
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.4;
+
+    color: #FFFFFF;
+
+    margin: 0;
+
+    transition: color 0.3s ease;
+}
+
+/* Remove Description & Arrow */
+
+#toolkit .tool-meta span,
+#toolkit .tool-arrow,
+#toolkit .toolkit-subtitle {
+    display: none;
+}
+
+/* ================================================
+   PREMIUM ORANGE HOVER EFFECT
+   ================================================ */
+
+@media (hover: hover) and (pointer: fine) {
+
+    #toolkit .tool-card:hover {
+        transform: translateY(-5px);
+
+        background: linear-gradient(
+            145deg,
+            #25201B,
+            #141414
+        );
+
+        border-color: rgba(255, 130, 0, 0.6);
+
+        box-shadow:
+            0 10px 30px rgba(255, 130, 0, 0.10);
+    }
+
+    #toolkit .tool-card:hover .tool-icon {
+        transform: scale(1.12);
+    }
+
+    #toolkit .tool-card:hover .tool-meta h3 {
+        color: #FF8200;
+    }
+}
+
+/* ================================================
+   COMPACT HORIZONTAL TEXT MARQUEE
+   ================================================ */
+
+#toolkit .name-marquee {
+    width: 100%;
+
+    margin-top: 55px;
+
+    padding-block: 15px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.09);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+
+    overflow: hidden;
+}
+
+#toolkit .name-marquee-track {
+    display: flex;
+    align-items: center;
+
+    width: max-content;
+    gap: 0;
+
+    animation: toolkitTextScroll 45s linear infinite;
+}
+
+#toolkit .name-marquee-group {
+    display: flex;
+    align-items: center;
+
+    flex-shrink: 0;
+
+    gap: 35px;
+    padding-right: 35px;
+}
+
+/* Reduced Text Size */
+
+#toolkit .name-marquee-track span {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 18px;
+
+    font-family: var(--font-display);
+
+    font-size: clamp(17px, 2.1vw, 28px);
+    font-weight: 500;
+    line-height: 1.4;
+
+    letter-spacing: -0.025em;
+
+    color: rgba(255, 255, 255, 0.9);
+
+    white-space: nowrap;
+}
+
+/* Orange Arrow */
+
+#toolkit .name-marquee-track svg {
+    width: 20px;
+    height: 20px;
+
+    flex-shrink: 0;
+    color: #FF8200;
+}
+
+/* Seamless Horizontal Animation */
+
+@keyframes toolkitTextScroll {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* Pause On Hover */
+
+#toolkit .name-marquee:hover .name-marquee-track {
+    animation-play-state: paused;
+}
+
+/* ================================================
+   TABLET RESPONSIVE
+   ================================================ */
+
+@media (max-width: 1024px) {
+
+    #toolkit .toolkit-grid {
+        max-width: 720px;
+
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    #toolkit .tool-card {
+        min-height: 135px;
+    }
+
+    #toolkit .tool-icon {
+        width: 52px;
+        height: 52px;
+    }
+}
+
+/* ================================================
+   MOBILE RESPONSIVE
+   ================================================ */
+
+@media (max-width: 600px) {
+
+    #toolkit {
+        padding-top: 50px;
+        padding-bottom: 20px;
+    }
+
+    #toolkit .toolkit-heading-wrap {
+        margin-bottom: 25px;
+    }
+
+    #toolkit .toolkit-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+
+        gap: 10px;
+    }
+
+    #toolkit .tool-card {
+        min-height: 105px;
+
+        padding: 13px 5px;
+        gap: 10px;
+
+        border-radius: 13px;
+    }
+
+    #toolkit .tool-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    #toolkit .tool-meta h3 {
+        font-size: 11px;
+        font-weight: 500;
+    }
+
+    #toolkit .name-marquee {
+        margin-top: 30px;
+        padding-block: 10px;
+    }
+
+    #toolkit .name-marquee-group {
+        gap: 22px;
+        padding-right: 22px;
+    }
+
+    #toolkit .name-marquee-track span {
+        font-size: 16px;
+        gap: 12px;
+    }
+
+    #toolkit .name-marquee-track svg {
+        width: 15px;
+        height: 15px;
+    }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #toolkit .name-marquee-track {
+        animation: none;
+    }
+
+    #toolkit .name-marquee {
+        overflow-x: auto;
+    }
+
+    #toolkit .name-marquee-group:nth-child(2) {
+        display: none;
+    }
+
+    #toolkit .tool-card,
+    #toolkit .tool-icon {
+        transition: none;
+    }
+}
 
